@@ -6,3 +6,6 @@ Welcome to the blasr wiki!
 
 Blasr Advanced Options:
 * [To produce alignments in favor of substitutions instead of short indels](https://github.com/PacificBiosciences/blasr/wiki/Advanced-options:-to-produce-alignments-in-favor-of-substitutions-instead-of-short-indels.)
+
+* [To align short reads using blasr]
+(https://github.com/PacificBiosciences/blasr/wiki/Advanced-options:-to-align-very-short-reads)
