@@ -20,9 +20,9 @@ Blasr can print alignments using the following file formats.
 
 **(e) blasr option: -m 4**
 
-   Space-delimited summary of alignments containing 12 fields:
+   Space-delimited summary of alignments containing 13 fields:
 
-   qname tname score pctsimilarity qstrand qstart qend qseqlength tstrand tstart tlength mapqv
+   qname tname score pctsimilarity qstrand qstart qend qseqlength tstrand tstart tend tseqlength mapqv
 
 **(f) blasr option: -m 5**
 
