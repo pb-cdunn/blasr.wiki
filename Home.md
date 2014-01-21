@@ -2,6 +2,8 @@ Welcome to the blasr wiki!
 
 [Try blasr out quickly in Ubuntu!](https://github.com/ylipacbio/blasrbinary/)
 
+[Blasr Installation Qs and As](https://github.com/PacificBiosciences/blasr/wiki/Blasr-Installation-Qs-&-As)
+
 [Blasr Output Formats](https://github.com/PacificBiosciences/blasr/wiki/Blasr-Output-Format)
 
 Blasr Advanced Options:
