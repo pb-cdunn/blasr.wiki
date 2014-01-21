@@ -52,9 +52,10 @@ These errors usually due to the fact that hdf5 headers and library are not insta
              $ cd PATH_TO_YOUR_HDF5
              $ ./configure --prefix=/home/you/anypath/ && make && make install
 
-    and then export the following paths. 
+    and then export the following paths before compile blasr.
 
-            export LIBRARY_PATH=$LIBRARY_PATH:/home/you/anypath/lib
-            export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/you/anypath/lib
-            export C_INCLUDE_PATH=$C_INCLUDE_PATH:/home/you/anypath/include
-            export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:/home/you/anypath/include
+             $ cd PATH_TO_YOUR_BLASR
+             $ export HDF5INCLUDEDIR=/home/you/anypath/include
+             $ export HDF5LIBDIR=/home/you/anypath/lib
+             $ make && make install
+
