@@ -8,7 +8,7 @@ Blasr can print alignments using the following file formats.
 
    Space-delimited summary of alignments containing 11 fields:
 
-   qname tname qstrand tstrand score pctsimilarity tstart tend tlength qstart qend qlength ncells
+    qName tName qStrand tStrand score pctSimilarity tStart tEnd tLength qStart qEnd qLength nCells
 
 **(c) blasr option: -m 2**
 
@@ -22,13 +22,13 @@ Blasr can print alignments using the following file formats.
 
    Space-delimited summary of alignments containing 13 fields:
 
-   qname tname score pctsimilarity qstrand qstart qend qseqlength tstrand tstart tend tseqlength mapqv
+    qName tName score pctSimilarity qStrand qStart qEnd qLength tStrand tStart tEnd tLength mapQV
 
 **(f) blasr option: -m 5**
 
    Space-delimited machine-parsable format containing 19 fields:
 
-   qname qlength qstart qend qstrand tname tlength tstart tend tstrand score nummatch nummismatch numins numdel mapqv qalignedseq matchpattern talignedseq
+    qName qLength qStart qEnd qStrand tName tLength tStart tEnd tStrand score numMatch numMismatch numIns numDel mapQV qAlignedSeq matchPattern tAlignedSeq
 
 **(g) blasr option: -sam**
 
