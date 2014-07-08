@@ -3,13 +3,9 @@ What if Blasr failed to compile because of the hdf5 errors, such as:
 
     H5Cpp.h: No such file or directory
 
-or 
-
-    In function H5Z_init_interface':H5Z.c:(.text+0x257): undefined reference toSZ_encoder_enabled'
-
 ##Answer to question 1:
 
-These errors usually due to the fact that hdf5 headers and library are not installed or not found. You may want to: 
+These errors are usually due to the fact that hdf5 headers and library are not installed or not found. You may want to: 
 
 * Download and compile hdf5 library
 
@@ -59,3 +55,15 @@ These errors usually due to the fact that hdf5 headers and library are not insta
              $ export HDF5LIBDIR=/home/you/anypath/lib
              $ make && make install
 
+##Question 2: 
+What if Blasr failed to compile because of libz errors, such as:
+
+    In function H5Z_init_interface':H5Z.c:(.text+0x257): undefined reference toSZ_encoder_enabled'
+
+##Answer to question 2:
+
+This is usually due to the fact that the libz library is not found or linked. One possibility is that libz is not installed, which happens rarely; a more common reason is that, in some systems, in order to link a statically compiled program with libz, '-lsz' needs to be used instead of '-lz'. So you may want to: 
+
+* Either edit common.mk and add '-lsz' to HDF5LDFLAGS
+
+* Or, edit common.mk and append 'STATIC ?=' to the end, so that blasr will be compiled dynamically. 
