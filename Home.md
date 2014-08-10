@@ -11,3 +11,6 @@ Blasr Advanced Options:
 
 * [To align short reads using blasr]
 (https://github.com/PacificBiosciences/blasr/wiki/Advanced-options:-to-align-very-short-reads)
+
+* [To align short and nearly identical query and target]
+(https://github.com/PacificBiosciences/blasr/wiki/To-align-nearly-identical-short-query-&-target)
