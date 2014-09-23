@@ -67,3 +67,5 @@ This is usually due to the fact that the libz library is not found or linked. On
 * Either edit common.mk and add '-lsz' to HDF5LDFLAGS
 
 * Or, edit common.mk and append 'STATIC ?=' to the end, so that blasr will be compiled dynamically. 
+
+* Or, install glibc-static and zlib-static
