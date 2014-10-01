@@ -69,3 +69,25 @@ This is usually due to the fact that the libz library is not found or linked. On
 * Or, edit common.mk and append 'STATIC ?=' to the end, so that blasr will be compiled dynamically. 
 
 * Or, install glibc-static and zlib-static
+
+
+##Question 3:
+What if blasr failed to run with the following message:
+
+    blasr: error while loading shared libraries: libhdf5_cpp.so.8: cannot open shared object file: No such file or directory
+
+##Answer to question 3:
+
+You may try the following:
+
+    # Export path_to_your_HDF5_lib to environment variable LD_LIBRARY_PATH 
+    $ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:path_to_your_hdf5_lib
+
+    # Temporarily export path_to_your_HDF5_lib every time you run blasr
+    $ LD_LIBRARY_PATH=$LD_LIBRARY_PATH:path_to_your_hdf5_lib ./blasr
+
+    # Permanently copy hdf5 *.so files to system LD_LIBRARY_PATH (e.g., /usr/lib)
+    # Echo to find your system LD_LIBRARY_PATH
+    $ echo $LD_LIBRARY_PATH
+    # Then copy hdf5 *.so files to your system LD_LIBRARY_PATH
+   
