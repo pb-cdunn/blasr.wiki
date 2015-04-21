@@ -55,9 +55,9 @@ Notes:
 
 In short, each zmw produces only one unrolled polymerase read, which may contain multiple subreads. A subread name 'movie/zmw/YS_YE' describes a subread starting from YS, ending at YE in the coordinate of zmw polymerase read. For example, zmw 223 of a movie m130812_185809_42141_c100533960310000001823079711101380_s1_p0 may produce an unrolled polymerase read of length 10000. And this polymerase read may contain three subreads:
 
-        m130812_185809_42141_c100533960310000001823079711101380_s1_p0/223/0_3000 -> starts from base 0, ends at base 3000 of polymerase read
-        m130812_185809_42141_c100533960310000001823079711101380_s1_p0/223/3050_6000 -> starts from base 3050 ends at base 6000 of polymerase read
-        m130812_185809_42141_c100533960310000001823079711101380_s1_p0/223/6050_9800 -> starts from base 6050 ends at base 9800 of polymerase read
+    m130812_185809_42141_c100533960310000001823079711101380_s1_p0/223/0_3000 -> starts from base 0, ends at base 3000 of polymerase read
+    m130812_185809_42141_c100533960310000001823079711101380_s1_p0/223/3050_6000 -> starts from base 3050 ends at base 6000 of polymerase read
+    m130812_185809_42141_c100533960310000001823079711101380_s1_p0/223/6050_9800 -> starts from base 6050 ends at base 9800 of polymerase read
 
 Tips:
    If blasr option -header is specified and output file format is -m 1, -m 4 or -m 5, then fields will be printed to the first line of the output file.
