@@ -14,3 +14,6 @@ Blasr Advanced Options:
 
 * [To align short and nearly identical query and target]
 (https://github.com/PacificBiosciences/blasr/wiki/To-align-nearly-identical-or-short-query-&-target)
+
+* [To output unaligned PacBio reads in FASTA and FASTQ]
+(https://github.com/PacificBiosciences/blasr/wiki/To-output-unaligned-PacBio-reads-in-FASTA-and-FASTQ)
