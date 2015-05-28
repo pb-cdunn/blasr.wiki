@@ -17,3 +17,6 @@ Blasr Advanced Options:
 
 * [To output unaligned PacBio reads in FASTA and FASTQ]
 (https://github.com/PacificBiosciences/blasr/wiki/To-output-unaligned-PacBio-reads-in-FASTA-and-FASTQ)
+
+* [To align very long & almost identical sequences]
+(https://github.com/PacificBiosciences/blasr/wiki/To-align-long-and-almost-identical-sequences)
