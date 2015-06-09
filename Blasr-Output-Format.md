@@ -51,7 +51,7 @@ Blasr can print alignments using the following file formats.
       (8) "ZM": zmw (hole) number.
 
 Notes: 
-    Reading material for understanding [PacBio Sequencing Template (SMRTBell)](https://flxlexblog.wordpress.com/2013/02/11/applications-for-pacbio-circular-consensus-sequencing/), [vedio](https://www.youtube.com/watch?v=X0nMvttOplo). 
+    Reading material for understanding [PacBio Sequencing Template (SMRTBell)](https://flxlexblog.wordpress.com/2013/02/11/applications-for-pacbio-circular-consensus-sequencing/), [video](https://www.youtube.com/watch?v=X0nMvttOplo). 
 
 In short, each zmw produces only one unrolled polymerase read, which may contain multiple subreads. A subread name 'movie/zmw/YS_YE' describes a subread starting from YS, ending at YE in the coordinate of zmw polymerase read. For example, zmw 223 of a movie m130812_185809_42141_c100533960310000001823079711101380_s1_p0 may produce an unrolled polymerase read of length 10000. And this polymerase read may contain three subreads:
 
