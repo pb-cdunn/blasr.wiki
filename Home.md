@@ -20,3 +20,6 @@ Blasr Advanced Options:
 
 * [To align very long & almost identical sequences]
 (https://github.com/PacificBiosciences/blasr/wiki/To-align-long-and-almost-identical-sequences)
+
+* [To produce SAM output using SAM 1.4 format]
+(https://github.com/PacificBiosciences/blasr/wiki/To-produce-SAM-output-in-SAM-1.4-format-(specifically,-to-represent-sequence-mismatches-and-matches-with-'X'-and-'='-instead-of-'M'-in-CIGAR)-using--cigarUseSeqMatch)
