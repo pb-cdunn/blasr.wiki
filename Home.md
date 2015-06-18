@@ -23,3 +23,6 @@ Blasr Advanced Options:
 
 * [To produce SAM output using SAM 1.4 format]
 (https://github.com/PacificBiosciences/blasr/wiki/To-produce-SAM-output-in-SAM-1.4-format-(specifically,-to-represent-sequence-mismatches-and-matches-with-'X'-and-'='-instead-of-'M'-in-CIGAR)-using--cigarUseSeqMatch)
+
+* [To fileter alignments based on alignment length, accuracy, hit policy and etc.]
+(https://github.com/PacificBiosciences/blasr/wiki/To-filter-alignment-based-on-alignment-length,-percentage-accuracy,-hit-policy-and-etc.)
