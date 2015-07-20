@@ -11,49 +11,27 @@ These errors are usually due to the fact that hdf5 headers and library are not i
 
     Blasr supports hdf5 1.8.4, 1.8.11 and 1.8.12, which can be downloaded from [http://www.hdfgroup.org/downloads/index.html]. We recommend to install hdf5 from strach (i.e., source code), instead of using the shared library directly. Do:
 
-        $ cd PATH_TO_YOUR_HDF5  # for example  $ cd /home/you/hdf5-1.8.12/
-        $ ./configure && make
+        cd PATH_TO_YOUR_HDF5  # for example  $ cd /home/you/hdf5-1.8.12/
+        ./configure && make
 
-* Verify that hdf5 headers and libraries have been created successfully.
+* Compile blasr with a specific installation of hdf5:
 
-        $ cd PATH_TO_YOUR_HDF5
-        $ ls hdf5/include # You will see a bunch of headers such as H5Cpp.h, H5File.h and etc.
-        $ ls hdf5/lib # You will see libraries such as libhdf5.a, libhdf5.so and etc.
+  You can install hdf5 to any path that you want, e.g.,
 
-* Compile blasr without installing hdf5 to your system path.
+      cd PATH_TO_YOUR_HDF5
+      ./configure --prefix=/home/you/anypath/ && make && make install
 
-    Edit common.mk under YOUR_PATH_TO_BLASR:
+  and then export the following paths before compile blasr.
 
-            HDF5INCLUDEDIR ?= PATH_TO_YOUR_HDF5/hdf5/include
-            HDF5LIBDIR     ?= PATH_TO_YOUR_HDF5/hdf5/lib
-        
-    You should be able to compile blasr now. Alternative options which do not require editing common.mk are as follows.
+      cd PATH_TO_YOUR_BLASR
+      export HDF5_INCLUDE=/home/you/anypath/include
+      export HDF5_LIB=/home/you/anypath/lib
+      ./configure.py --no-pbbam --sub
+      make init-submodule
+      make all
+      make install  # TODO: double-check this.
 
-* Alternative option: compile blasr with hdf5 installed to your system path.
-
-    If you have write permission, you can either make install hdf5, e.g.,
-
-             $ cd PATH_TO_YOUR_HFD5
-             $ make install
-
-    or copy hdf5/include and hdf5/lib to your system header path and lib path respectively, e.g.,
-
-             $ cp -r hdf5/include YOUR_SYSTEM_HEADER_PATH
-             $ cp -r hdf5/lib YOUR_SYSTEM_HEADER_PATH
-
-* Alternative option: compile blasr without install hdf5 to your system path, and without editing common.mk.
-
-    You can install hdf5 to any path that you want, e.g.,
-
-             $ cd PATH_TO_YOUR_HDF5
-             $ ./configure --prefix=/home/you/anypath/ && make && make install
-
-    and then export the following paths before compile blasr.
-
-             $ cd PATH_TO_YOUR_BLASR
-             $ export HDF5INCLUDEDIR=/home/you/anypath/include
-             $ export HDF5LIBDIR=/home/you/anypath/lib
-             $ make && make install
+  See [travis.sh](https://github.com/PacificBiosciences/blasr/blob/master/travis.sh).
 
 ##Question 2: 
 What if Blasr failed to compile because of libz errors, such as:
@@ -77,6 +55,7 @@ What if blasr failed to run with the following message:
     blasr: error while loading shared libraries: libhdf5_cpp.so.8: cannot open shared object file: No such file or directory
 
 ##Answer to question 3:
+This happens when you pass `--shared` to `./configure.py`.
 
 You may try the following:
 
